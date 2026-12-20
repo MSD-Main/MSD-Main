@@ -1,15 +1,11 @@
 # MSD-Main
 
-I build Windows tools that work in Arabic and English.
+I build Windows tools in C# with a focus on speech recognition and desktop automation.
 
-## [SkyFall](https://github.com/MSD-Main/SkyFall)
+### [SkyFall](https://github.com/MSD-Main/SkyFall)
 
-My first public alpha, an experimental desktop assistant for Windows. Type a command, speak in Arabic and English, or ask it to draw in Paint with the mouse.
+An open-source **Skydive alternative for Windows**. SkyFall lets you control desktop apps in Arabic, English, or a mix of both. It runs common commands locally and can use a vision model for tasks that depend on what's on screen.
 
-[![SkyFall command bar](https://raw.githubusercontent.com/MSD-Main/SkyFall/main/docs/Bar.png)](https://github.com/MSD-Main/SkyFall)
+[![SkyFall command bar with an Arabic command](https://raw.githubusercontent.com/MSD-Main/SkyFall/main/docs/Bar.png)](https://github.com/MSD-Main/SkyFall)
 
-[Try the Windows alpha](https://github.com/MSD-Main/SkyFall/releases/tag/v0.1.0-alpha.1) · [How it works](https://github.com/MSD-Main/SkyFall#quick-start) · [Report an issue](https://github.com/MSD-Main/SkyFall/issues)
-
-### بالعربي
-
-بطوّر أدوات لويندوز تدعم العربي والإنجليزي. سكاي فول لسه نسخة تجريبية غير مكتملة. جرّب تقول «افتح المفكرة» أو «ارسم قلب» وشوف المؤشر بيرسم قدامك في الرسام.
+[Source code](https://github.com/MSD-Main/SkyFall) · [First alpha](https://github.com/MSD-Main/SkyFall/releases/tag/v0.1.0-alpha.1) · [الدليل بالعربي](https://github.com/MSD-Main/SkyFall/blob/main/docs/README.ar.md)
